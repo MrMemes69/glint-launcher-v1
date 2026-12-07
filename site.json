@@ -1,0 +1,8 @@
+{
+  "title": "Flint Launcher",
+  "description": "A browser-based preview of a Minecraft launcher interface.",
+  "language": "en",
+  "icons": {
+    "icon": "/favicon.png"
+  }
+}
