@@ -5,6 +5,15 @@ examples, not separate component demos: reusable controls such as icons and
 switches are shown inside the pages or dialogs that use them. The Modrinth
 catalog images use live results, so their contents may change.
 
+## Quick links
+
+[App shell](#app-shell-and-navigation) ·
+[Pages](#pages-and-home-sections) ·
+[Instance setup](#instance-setup) ·
+[Modpacks](#modpack-browsing) ·
+[Settings and dialogs](#settings-and-dialogs) ·
+[Shared helpers](#shared-visual-helpers)
+
 ## App shell and navigation
 
 | Component | Purpose | Screenshot |
