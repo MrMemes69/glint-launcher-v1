@@ -1,7 +1,11 @@
+import type { ReactNode } from 'react';
+
 export type IconName = 'play' | 'grid' | 'box' | 'download' | 'settings' | 'plus' | 'chevron' | 'search' | 'close' | 'check' | 'folder' | 'copy' | 'edit' | 'clock' | 'news' | 'book' | 'home' | 'external' | 'sliders' | 'layers' | 'cpu' | 'memory' | 'tag' | 'sort' | 'shield' | 'user' | 'terminal' | 'refresh' | 'save' | 'trash' | 'monitor';
-export function IconLabel({ icon, children }: { icon: IconName; children: React.ReactNode }) {
+
+export function IconLabel({ icon, children }: { icon: IconName; children: ReactNode }) {
   return <span className="inline-flex min-w-0 items-center gap-1.5"><Icon name={icon} className="h-3.5 w-3.5 text-current" /><span>{children}</span></span>;
 }
+
 export function Icon({ name, className = '' }: { name: IconName; className?: string }) {
   const paths: Record<IconName, string> = {
     play: 'm8 4 12 8-12 8Z', grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',

@@ -1,4 +1,5 @@
 const api = 'https://api.modrinth.com/v2';
+export const modrinthErrorMessage = (error: unknown) => error instanceof Error && error.name !== 'TypeError' ? error.message : 'Couldn’t connect to Modrinth. Check your connection and try again.';
 export const packPageSize = 12;
 export const packLoaders = ['fabric', 'forge', 'neoforge', 'quilt'] as const;
 export const loaderName = (loader: string) => ({ fabric: 'Fabric', forge: 'Forge', neoforge: 'NeoForge', quilt: 'Quilt' })[loader] ?? loader;

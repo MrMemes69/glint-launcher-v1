@@ -43,6 +43,19 @@ npm run build
 The generated site is written to `dist/`. Deploy that directory to a static
 hosting provider to publish the browser preview.
 
+## Project structure
+
+- `src/App.tsx` — app state, navigation, and shared page coordination.
+- `src/pages/` — one folder per page. `Home/` contains the home page, selected
+  instance banner, and noticeboard.
+- `src/features/` — instance, settings, and modpack workflows.
+- `src/components/` — reusable visual controls such as icons, dialogs, and
+  switches.
+- `src/layout/` — the launcher sidebar and bottom launch dock.
+- `src/data/` — sample instances, settings, and noticeboard content.
+- `src/types.ts`, `src/styles.ts`, and `src/utils/` — shared types, styles, and
+  small helpers.
+
 ## Notes
 
 - The modpack catalog uses the public Modrinth API. The CurseForge option links
