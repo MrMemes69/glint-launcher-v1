@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="80" viewBox="0 0 640 80" fill="none">
+  <title>Flint instance icon collection</title>
+  <desc>Eight original Minecraft-inspired vector icons: grass block, diamond, crafting table, amethyst, redstone, ender pearl, pickaxe, and potion.</desc>
+  <defs>
+    <symbol id="grass" viewBox="0 0 64 64">
+      <path d="m32 5 25 13v28L32 59 7 46V18Z" fill="#3b2c24"/>
+      <path d="m8 20 24 12v25L8 45Z" fill="#855533"/><path d="m32 32 24-12v25L32 57Z" fill="#62402b"/>
+      <path d="m32 6 24 12-24 13L8 18Z" fill="#9dc867"/>
+      <path d="m8 19 24 13v12l-6-3v-6l-5-2v5l-6-3v-6l-7-4Z" fill="#63953d"/>
+      <path d="m32 32 24-13v10l-6 3v6l-6 3v-6l-5 3v6l-7 4Z" fill="#4e7b32"/>
+      <path d="m17 17 8-4 6 3-8 4Zm19-4 8 4-6 3-8-4Zm-7 10 6-3 6 3-6 3Z" fill="#b9df86"/>
+      <path d="m12 36 5 3v4l-5-3Zm9 6 7 4v5l-7-4Z" fill="#b17b4b"/><path d="m38 48 6-3v4l-6 3Zm10-9 5-3v5l-5 3Z" fill="#92623b"/>
+    </symbol>
+    <symbol id="diamond" viewBox="0 0 64 64">
+      <path d="M19 8h26l14 17-27 34L5 25Z" fill="#173b44"/>
+      <path d="M20 11h24l11 14-23 29L9 25Z" fill="#45b9c2"/>
+      <path d="M20 11h24l-7 14H27Z" fill="#c3fff1"/><path d="m9 25 11-14 7 14Z" fill="#79e7dc"/>
+      <path d="m44 11 11 14H37Z" fill="#8fe6e5"/><path d="m9 25 23 29-5-29Z" fill="#2a8caa"/>
+      <path d="M27 25h10l-5 29Z" fill="#83eee0"/><path d="M37 25h18L32 54Z" fill="#31a4bb"/>
+      <path d="M13 25h38M21 13l6 12 5 23 5-23 6-12" stroke="#e0fff3" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M9 5v8M5 9h8M55 44v8M51 48h8" stroke="#dcf8df" stroke-width="2"/>
+    </symbol>
+    <symbol id="craft" viewBox="0 0 64 64">
+      <path d="m32 5 25 13v28L32 59 7 46V18Z" fill="#38291f"/>
+      <path d="m9 19 23 13v24L9 44Z" fill="#af7845"/><path d="m32 32 23-13v25L32 56Z" fill="#80502e"/>
+      <path d="m32 7 23 12-23 12L9 19Z" fill="#dfb57c"/>
+      <path d="m18 15 23 12m-15-16 23 12M17 23l23-12M25 27l23-12" stroke="#715030" stroke-width="2.5"/>
+      <path d="m12 25 5 3v17l-5-3Zm14 7 4 2v19l-4-2ZM35 34l4-2v19l-4 2Zm14-9 4-2v19l-4 2Z" fill="#533820"/>
+      <path d="m18 31 6 3v5l-2-1v9l-3-2v-9l-1-1Z" fill="#e1bf82"/>
+      <path d="m42 33 4-2v7l-1 1v8l-3 2v-9l-2-1v-4Z" fill="#d5a969"/>
+    </symbol>
+    <symbol id="stone" viewBox="0 0 64 64">
+      <path d="m7 48 9-8 10 3 12-5 19 11-24 11Z" fill="#3a314b"/>
+      <path d="m10 48 8-5 12 4 10-5 14 8-21 7Z" fill="#79618e"/>
+      <path d="m24 43-2-25L33 5l11 14-6 27-7 8Z" fill="#5f4591"/>
+      <path d="M33 8 25 19l7 6 9-6Z" fill="#e0baf8"/><path d="m25 19 2 23 5 8V25Z" fill="#a778d2"/>
+      <path d="m32 25 9-6-5 25-4 6Z" fill="#8756b7"/>
+      <path d="M11 32 18 21l8 12-2 17-7 3-5-7Z" fill="#a880ca"/><path d="m18 24-4 9 5 3 5-3Z" fill="#edc9fc"/>
+      <path d="m19 36-2 14 5-2 2-15Z" fill="#69418c"/>
+      <path d="m40 34 8-13 8 14-5 17-10-4Z" fill="#966bc4"/><path d="m48 24-5 10 5 3 5-2Z" fill="#e3bbf7"/><path d="m48 37-5 10 6 3 4-15Z" fill="#6f479b"/>
+      <path d="M9 9v8M5 13h8M53 5v6M50 8h6" stroke="#e8d3ff" stroke-width="2"/>
+    </symbol>
+    <symbol id="redstone" viewBox="0 0 64 64">
+      <path d="m9 36 11-6 2-15 13-7 14 7 5 20 7 9-29 16L4 45Z" fill="#461e26"/>
+      <path d="m22 17 13-6 11 6-12 7Z" fill="#ff7772"/><path d="m22 17 12 7-3 23-11-7Z" fill="#c63e45"/>
+      <path d="m34 24 12-7 6 21-21 9Z" fill="#932b3c"/>
+      <path d="m10 38 10-5 12 13-12 7L7 45Z" fill="#ec5554"/>
+      <path d="m31 46 20-12 7 10-26 13-12-5Z" fill="#ab3441"/>
+      <path d="m27 18 8-4 5 3-8 4Zm-14 22 6-3 4 4-6 3Z" fill="#ffada0"/>
+      <path d="M10 15v8M6 19h8M53 7v8M49 11h8" stroke="#ff9d80" stroke-width="2"/>
+    </symbol>
+    <symbol id="ender" viewBox="0 0 64 64">
+      <path d="M23 5h18l15 15v23L41 58H23L8 43V20Z" fill="#102f32"/>
+      <path d="M24 9h15l13 13v19L39 54H25L12 41V22Z" fill="#1f625c"/>
+      <path d="m25 10-12 13v15l10-8 8-13 10-5Z" fill="#63b9a0"/>
+      <path d="m17 23 9-9h9l-8 9-5 10-7 3Z" fill="#a6e0bb"/>
+      <path d="m31 27 16-7 4 8-5 16-10 7-8-5 10-12Z" fill="#328c7d"/>
+      <path d="m20 40 9 7 11 2-4 4H25L14 41Z" fill="#174843"/>
+      <path d="M10 7v8M6 11h8M55 48v9M51 52h8" stroke="#c29bdd" stroke-width="2"/>
+      <path d="M47 7h4v4h-4ZM4 47h3v3H4Z" fill="#9c73bf"/>
+    </symbol>
+    <symbol id="pickaxe" viewBox="0 0 64 64">
+      <path d="m12 10 20-5 19 11 8 17-10 4-7-15-7-4-27 5-3-9Z" fill="#183c43"/>
+      <path d="m9 15 23-6 16 10 7 12-5 2-7-13-10-6-23 5Z" fill="#61d4c8"/>
+      <path d="m11 15 21-6 9 6-9-2-20 5Z" fill="#b6f5df"/>
+      <path d="m33 19 7 5-24 34-9-7Z" fill="#382c25"/>
+      <path d="m34 23 3 2-22 29-4-3Z" fill="#b4824c"/>
+      <path d="m32 26 3 2-18 24-3-2Z" fill="#d6ab6b"/>
+      <path d="m35 17 7 4-5 8-7-5Z" fill="#2c8d8e"/><path d="m35 18 4 3-3 4-4-2Z" fill="#9debd7"/>
+      <path d="M10 32v8M6 36h8" stroke="#def4d3" stroke-width="2"/>
+    </symbol>
+    <symbol id="potion" viewBox="0 0 64 64">
+      <path d="M24 5h16v8h-3v12l15 14v13l-9 7H21l-9-7V39l15-14V13h-3Z" fill="#292a49"/>
+      <path d="M27 8h10v7H27Z" fill="#b8895a"/><path d="M28 8h6v3h-6Z" fill="#edc38d"/>
+      <path d="M29 15h6v12l14 14v10l-7 5H22l-7-5V41l14-14Z" fill="#b6b7dc"/>
+      <path d="M24 34h16l8 8v8l-7 5H23l-7-5v-8Z" fill="#ae5ab9"/>
+      <path d="m17 42 13 3 17-3v8l-6 5H23l-6-5Z" fill="#7b3d99"/>
+      <path d="M20 41h4v8h-4Zm10-23h2v11h-2Z" fill="#eee6fa"/>
+      <path d="M33 35h5v4h-5ZM26 47h4v4h-4Z" fill="#e491d9"/>
+      <path d="M50 10v8M46 14h8M12 22v6M9 25h6" stroke="#f0bbdf" stroke-width="2"/>
+    </symbol>
+  </defs>
+  <use href="#grass" x="8" y="8" width="64" height="64"/>
+  <use href="#diamond" x="88" y="8" width="64" height="64"/>
+  <use href="#craft" x="168" y="8" width="64" height="64"/>
+  <use href="#stone" x="248" y="8" width="64" height="64"/>
+  <use href="#redstone" x="328" y="8" width="64" height="64"/>
+  <use href="#ender" x="408" y="8" width="64" height="64"/>
+  <use href="#pickaxe" x="488" y="8" width="64" height="64"/>
+  <use href="#potion" x="568" y="8" width="64" height="64"/>
+</svg>
