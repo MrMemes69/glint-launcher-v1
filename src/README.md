@@ -67,6 +67,7 @@ in `App`; they are not separate components.
 src/
 ├── App.tsx
 ├── main.tsx
+├── _img-component/   Rendered component screenshots and their gallery guide
 ├── components/       Reusable visual controls
 ├── data/             Default instances, settings, pages, and noticeboard items
 ├── features/
@@ -154,3 +155,6 @@ Promote it to `components/` only if multiple unrelated areas reuse it. Keep
 cross-page state and navigation in `App`; keep temporary UI state inside the
 component that uses it. This keeps the parent-child relationships easy to
 follow without creating a deeply nested folder tree.
+
+For rendered examples of pages, components, and dialogs, see the
+[`_img-component/` gallery](./_img-component/README.md).
